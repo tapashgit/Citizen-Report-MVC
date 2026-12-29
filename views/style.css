@@ -1,0 +1,165 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0b5d3b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+.header img{
+    width: 350px;
+height: 150px;
+border-radius: 15px;
+padding-right: 20px;
+box-shadow: 3px 5px 15px gray;
+}
+.all{
+    color:chocolate;
+}
+
+.navigation {
+    background-color: #06452c;
+    text-align: center;
+    padding: 15px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: yellow;
+}
+
+.section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.section h2 {
+    color: #0b5d3b;
+}
+
+.welcome {
+    background-color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.welcome h2 {
+    color: #0b5d3b;
+}
+
+.button {
+    display: inline-block;
+    background-color: #0b5d3b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #06452c;
+}
+
+.statistics {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 20px;
+}
+
+.stat-box {
+    background-color: white;
+    width: 200px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.stat-box h2 {
+    color: #0b5d3b;
+}
+
+form {
+    width: 90%;
+    margin: auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="file"] {
+    border: none;
+}
+
+input[type="submit"], input[type="reset"] {
+    width: auto;
+    padding: 10px 20px;
+    background-color: #0b5d3b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+input[type="reset"] {
+    background-color: gray;
+}
+
+table {
+    width: 100%;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #0b5d3b;
+    color: white;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #06452c;
+    color: white;
+    padding-right: 30px;
+    /* text-align: center; */
+    /* padding: 20px; */
+}
+
+ul li {
+    margin: 10px;
+}
+input[type="radio"] {
+    width: auto;
+    margin-top: 0;
+}
+
